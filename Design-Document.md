@@ -25,3 +25,8 @@ To avoid these issues, single-cell RNA sequencing is used to allow for global ge
 ## Milestones 
 
 ### Timeline 
+
+| Week | Anisa | Sid | Saavan | Samantha | 
+| --- | --- | --- | --- | --- |
+| March 17th | Read papers and install software | Read papers and install software | Read papers and install software | Read papers and install software | 
+| March 21st | Write design doc and work on presentation, create a better timeline | Brainstorm design doc and work on presentation, create timeline | Brainstorm design doc and work on presentation, create timeline | Brainstorm design doc and work on presentation, create timeline |
