@@ -19,7 +19,7 @@ To avoid these issues, single-cell RNA sequencing is used to allow for global ge
 ## Goals and Non-Goals 
 - See if genes of interest are highly expressed in a cluster 
 - quantify the within cluster variation 
-
+- Try merging pipeline one and two ourselves 
 ## Proposed Solution 
 
 ### Pipeline Breakdown
