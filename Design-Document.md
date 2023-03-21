@@ -17,6 +17,8 @@ To avoid these issues, single-cell RNA sequencing is used to allow for global ge
 ## Context 
 
 ## Goals and Non-Goals 
+- See if genes of interest are highly expressed in a cluster 
+- quantify the within cluster variation 
 
 ## Proposed Solution 
 
