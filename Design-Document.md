@@ -32,3 +32,7 @@ To avoid these issues, single-cell RNA sequencing is used to allow for global ge
 | --- | --- | --- | --- | --- |
 | March 17th | Read papers and install software | Read papers and install software | Read papers and install software | Read papers and install software | 
 | March 21st | Write design doc and work on presentation, create a better timeline | Brainstorm design doc and work on presentation, create timeline | Brainstorm design doc and work on presentation, create timeline | Brainstorm design doc and work on presentation, create timeline |
+| April 3rd | Implement Dr. Barefield's feedback on output | Implement Dr. Barefield's feedback on output | Implement Dr. Barefield's feedback on output |
+| April 10th | Test and debug pipeline | Test and debug pipeline | Test and debug pipeline | 
+| April 17th | Test and debug pipeline | Test and debug pipeline | Test and debug pipeline | 
+| April 24th | Prepare final presentation | Prepare final presentation | Prepare final presentation |
