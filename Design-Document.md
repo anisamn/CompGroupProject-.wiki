@@ -4,7 +4,7 @@ This project was completed by Anisa Nasse, Sid Mehrotra, Saavan Patel and Samant
 The project is meant to add and improve the original 'scRNA-Seq Variation in Mouse Heart Pipeline' created by the Barefield Lab.  
 
 ## Overview 
-The coordinated contraction of a heartbeat is established by the cardiac conduction system, a system of muscle cells in the walls of the heart. This is an intricate structure within the body essential for the formation and functioning of the heart. Disturbances to this system can lead to health defects and even death.
+The coordinated contraction of a heartbeat is established by the cardiac conduction system, an organization of muscle cells in the walls of the heart. This is an intricate structure within the body essential for the formation and functioning of the heart. Disturbances to this system can lead to health defects and even death.
 The cardiac conduction system is made up of sinoatrial node, His bundle, Purkinje fibers, atrioventricular node, and bundle branch. Each component is made up of unique cardiac cell types, each with their own set of properties. Each component of the cardiac conduction system contains significant intracomponent cell-type heterogeneity, meaning each part of the CCS system contains unique cells with their own properties. 
 An analysis of the individual cells within the CCS can aid researchers in developing a better understanding of heart development and functioning. 
 The complexity of tissue within this system prevents in depth investigation on the cells within. When studying the molecular signatures of cardiac conduction cell types, a number of challenges arise. These include: 
