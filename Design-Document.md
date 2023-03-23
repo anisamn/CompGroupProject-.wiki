@@ -26,7 +26,7 @@ To improve the functioning of the original scRNA-Seq Variation in Mouse Heart to
 ### Pipeline Breakdown
  
 ![COMPgpWorkflow (2)](https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png)
-The original pipeline works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, clusters and quantifies the cells identified. In the end, the program outputs... 
+The original pipeline works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. 
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
@@ -41,7 +41,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 - Don't worry too much about plots output by pipeline 2
 
 ## Proposed Solution 
-![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
+![COMPgpWorkflow (3)](https://user-images.githubusercontent.com/125702969/227310721-23fb91d4-4b5f-41c7-8a1e-86d1c8c3948e.png)
 The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered. (include outputs and what they contain) 
 
 ![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
