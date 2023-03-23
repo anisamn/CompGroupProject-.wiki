@@ -24,8 +24,7 @@ As mentioned above, single-cell RNA sequencing is used for global gene expressio
 To improve the functioning of the original scRNA-Seq Variation in Mouse Heart tool, pipelines one and two will be merged to prevent possible errors from arising and to make running the tool easier for users. And, an additional parameter to visualize which genes of interest are highly expressed within a cluster will be made. 
 
 ### Pipeline Breakdown
-![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
-The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered. 
+ 
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
@@ -40,6 +39,9 @@ This pipeline will help researchers more easily differentiate cells from the sam
 - Don't worry too much about plots output by pipeline 2
 
 ## Proposed Solution 
+![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
+The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered.
+
 ![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
 The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add a parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. **(A.)** This is where the proposed merging of the two pipelined will occurr. **(B.)** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
 
