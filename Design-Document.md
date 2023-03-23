@@ -6,7 +6,7 @@ The project is meant to add and improve the original 'scRNA-Seq Variation in Mou
 ## Overview 
 The coordinated contraction of a heartbeat is established by the cardiac conduction system. This is an organization of muscle cells in the walls of the heart, essential for its formation and functioning. Disturbances to this system can lead to health defects and even death.
 The cardiac conduction system is made up of sinoatrial node, His bundle, Purkinje fibers, atrioventricular node, and bundle branch. The distinctive components of the cardiac conduction system contain significant intracomponent cell-type heterogeneity, meaning all parts contain unique cardiac cell types, each with their own set of properties.
-An analysis of the individual cells within the CCS can aid researchers in developing a better understanding of heart development and functioning. 
+An analysis of the individual cells within the cardiac conduction system can aid researchers in developing a better understanding of heart development and functioning. 
 The complexity of tissue within this system prevents in depth investigation on the cells within. When studying the molecular signatures of cardiac conduction cell types, a number of challenges arise. 
 These include: 
 - Low total number of muscle cells within the heart
@@ -24,14 +24,14 @@ The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines
 Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W., Chirikian, O., Choi, S., Venkatraman, S., Adams, E. L., Tessier-Lavigne, M., Wu, J. C., &amp; Wu, S. M. (2019). Transcriptomic profiling of the developing cardiac conduction system at single-cell resolution. Circulation Research, 125(4), 379–397. https://doi.org/10.1161/circresaha.118.314578 
 
 ## Context 
-As mentioned above, single-cell RNA sequencing is used to allow for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The scRNA-Seq Variation in Mouse Heart Pipeline was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by Cell Ranger. The Cell Ranger output can then be used to make plots and tables of significant clusters and differentially expressed features. 
-
+As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
+To improve the functioning of the original scRNA-Seq Variation in Mouse Heart tool, pipelines one and two will be merged to prevent possible errors from arising and to make running the tool easier for users. And, an additional parameter to visualize which genes of interest are highly expressed within a cluster will be made. 
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
 ### Goals 
 - Main goal: merge pipelines one and two 
-- Add additional parameters to pipeline two that woudld see if genes of interest are highly expressed in a cluster 
+- Add additional parameters to pipeline two that woudld see if genes of interest are highly expressed in a cluster (should be able to specify the gene of interest too!) 
 - possibly add a parameter allowing for the quantification of within cluster variation 
 ### Non-Goals 
 - Don't worry too much about errors in pipeline one 
@@ -40,8 +40,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 
 ## Proposed Solution 
 ![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
-The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs.  
-
+The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. ** A. ** This is where the proposed merging of the two pipelined will occurr. ** B. ** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
 
 
 ## Milestones 
