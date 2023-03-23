@@ -40,7 +40,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 
 ## Proposed Solution 
 ![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
-The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. **A.** This is where the proposed merging of the two pipelined will occurr. **B.** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
+The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. **(A.)** This is where the proposed merging of the two pipelined will occurr. **(B.)** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
 
 
 ## Milestones 
