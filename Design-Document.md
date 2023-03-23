@@ -51,9 +51,9 @@ The main goals are to merge the two pipelines as suggested by the original scRNA
 
 
 ## Milestones 
-- Completion of Pipeline merge 
-- Completion of parameter addition 
-- Completion of final presentation 
+- Completion of extraction of MYBPHL positive cells (A) by April 5th 
+- Completion of list of highly expressed genes from positive cells (B) by April 12th 
+- Completion of list re-clustering (C) by April 24th
 
 ### Timeline 
 
