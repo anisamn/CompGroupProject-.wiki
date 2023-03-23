@@ -33,6 +33,9 @@ This pipeline will help researchers more easily differentiate cells from the sam
 The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs.  
 
 ### Pipeline Breakdown
+[mouseheartpipeline.pdf](https://github.com/anisamn/CompGroupProject-/files/11053550/mouseheartpipeline.pdf)
+
+
 
 ## Milestones 
 
