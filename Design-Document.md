@@ -32,6 +32,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 ### Goals 
 - Main goal: merge pipelines one and two 
 - Add additional parameters to pipeline two that woudld see if genes of interest are highly expressed in a cluster (should be able to specify the gene of interest too!) 
+- Expanding use of the tool beyond heart cell analysis 
 - possibly add a parameter allowing for the quantification of within cluster variation 
 ### Non-Goals 
 - Don't worry too much about errors in pipeline one 
