@@ -5,7 +5,7 @@ The project is meant to add and improve the original 'scRNA-Seq Variation in Mou
 
 ## Overview 
 The coordinated contraction of a heartbeat is established by the cardiac conduction system. This is an organization of muscle cells in the walls of the heart, essential for its formation and functioning. Disturbances to this system can lead to health defects and even death.
-The cardiac conduction system is made up of sinoatrial node, His bundle, Purkinje fibers, atrioventricular node, and bundle branch. The distinctive components of the cardiac conduction system contain significant intracomponent cell-type heterogeneity, meaning all parts contain unique cardiac cell types, each with their own set of properties.
+The cardiac conduction system is made up of the sinoatrial node, His bundle, Purkinje fibers, atrioventricular node, and bundle branch. The distinctive components of the cardiac conduction system contain significant intracomponent cell-type heterogeneity, meaning all parts contain unique cardiac cell types, each with their own set of properties.
 An analysis of the individual cells within the cardiac conduction system can aid researchers in developing a better understanding of heart development and functioning. 
 The complexity of tissue within this system prevents in depth investigation on the cells within. When studying the molecular signatures of cardiac conduction cell types, a number of challenges arise. 
 These include: 
@@ -14,7 +14,7 @@ These include:
 - Difficulty isolating the muscle cells from the heart 
 - limited number of molecular markers for the cells within the cardiac conduction system
 
-To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow for global gene expression analysis at a single cell resolution. ScRNA-seq can find expression differences between individual cells in tissues. The goal of the original scRNA-Seq Variation in Mouse Heart Pipeline was to create a software tool that would remap, quantify and cluster developing mouse heart cells from their NCBI GEO Repository (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132658). This tool can be used to find genes within the cardiac conduction system express high variance within clusters. 
+To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow for global gene expression analysis at a single cell resolution. ScRNA-seq can find expression differences between individual cells in tissues. The goal of the original scRNA-Seq Variation in Mouse Heart Pipeline was to create a software tool that would remap, quantify and cluster developing mouse heart cells from their NCBI GEO Repository (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132658). This tool can be used to find genes within the cardiac conduction system that express high variance within clusters. 
 
 ### Pipeline Breakdown
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
@@ -41,7 +41,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 
 ## Proposed Solution 
 ![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
-The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. **(A.)** This is where the proposed merging of the two pipelined will occurr. **(B.)** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
+The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add a parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. **(A.)** This is where the proposed merging of the two pipelined will occurr. **(B.)** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
 
 
 ## Milestones 
@@ -52,7 +52,7 @@ The main goals are to merge the two pipelines as suggested by the original scRNA
 | --- | --- | --- | --- | --- |
 | March 17th | Read papers and install software | Read papers and install software | Read papers and install software | Read papers and install software | 
 | March 21st | Write design doc and work on presentation, create a better timeline | Brainstorm design doc and work on presentation, create timeline | Brainstorm design doc and work on presentation, create timeline | Brainstorm design doc and work on presentation, create timeline |
-| April 3rd | Implement Dr. Barefield's feedback on output | Implement Dr. Barefield's feedback on output | Implement Dr. Barefield's feedback on output |
-| April 10th | Test and debug pipeline | Test and debug pipeline | Test and debug pipeline | 
+| April 3rd | - Start on pipeline merge - Implement Dr. Barefield's feedback on output | - Start on pipeline merge - Implement Dr. Barefield's feedback on output | - Start on pipeline merge - Implement Dr. Barefield's feedback on output |
+| April 10th | - Start on parameter addition - Test and debug pipeline | - Start on parameter addition - Test and debug pipeline | - Start on parameter addition - Test and debug pipeline | 
 | April 17th | Test and debug pipeline | Test and debug pipeline | Test and debug pipeline | 
 | April 24th | Prepare final presentation | Prepare final presentation | Prepare final presentation |
