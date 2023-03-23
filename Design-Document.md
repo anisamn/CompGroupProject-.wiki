@@ -21,24 +21,25 @@ Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W.
 
 ## Context 
 As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
-To improve the functioning of the original scRNA-Seq Variation in Mouse Heart tool, pipelines one and two will be merged to prevent possible errors from arising and to make running the tool easier for users. And, an additional parameter to visualize which genes of interest are highly expressed within a cluster will be made. 
+To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter will be added after the clustering stage of pipeline two that will create a list of highly expressed MYBPHL positive cells, identify a list of highly expressed genes from these cells, then re-cluster the list of highly expressed genes. The MYBPHL gene is of interest because... 
 
 ### Pipeline Breakdown
  
 ![COMPgpWorkflow (2)](https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png)
 # change image size!
-The original pipeline works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. 
+# change flow to include new goal
+The original tool works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. 
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
 ### Goals 
-- Main goal: merge pipelines one and two 
-- Add additional parameters to pipeline two that woudld see if genes of interest are highly expressed in a cluster (should be able to specify the gene of interest too!) 
-- Expanding use of the tool beyond heart cell analysis 
-- possibly add a parameter allowing for the quantification of within cluster variation 
+- Main goal: Add a parameter that re-clusters highly expressed genes of cells that are MYBPHL positive. 
+-- if time -- 
+- With clusters, sort and identify new clusters from hallmark gene list 
+- Find and list highly differently expressed genes 
 ### Non-Goals 
 - Don't worry too much about errors in pipeline one 
-- Unless extra time, don't need to add the parameter for within cluster variation 
+- Don't need to combine pipelines one and two 
 - Don't worry too much about plots output by pipeline 2
 
 ## Proposed Solution 
