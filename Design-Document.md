@@ -20,6 +20,9 @@ To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow f
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
 The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered. 
 
+### References 
+Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W., Chirikian, O., Choi, S., Venkatraman, S., Adams, E. L., Tessier-Lavigne, M., Wu, J. C., &amp; Wu, S. M. (2019). Transcriptomic profiling of the developing cardiac conduction system at single-cell resolution. Circulation Research, 125(4), 379–397. https://doi.org/10.1161/circresaha.118.314578 
+
 ## Context 
 As mentioned above, single-cell RNA sequencing is used to allow for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The scRNA-Seq Variation in Mouse Heart Pipeline was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by Cell Ranger. The Cell Ranger output can then be used to make plots and tables of significant clusters and differentially expressed features. 
 
