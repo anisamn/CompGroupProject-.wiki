@@ -34,7 +34,7 @@ The main goals are to merge the two pipelines as suggested by the original scRNA
 
 ### Pipeline Breakdown
 [mouseheartpipeline.pdf](https://github.com/anisamn/CompGroupProject-/files/11053550/mouseheartpipeline.pdf)
-
+![](https://github.com/anisamn/CompGroupProject-/files/11053550/mouseheartpipeline.pdf)
 
 
 ## Milestones 
