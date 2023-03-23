@@ -23,8 +23,10 @@ Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W.
 As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
 To improve the functioning of the original scRNA-Seq Variation in Mouse Heart tool, pipelines one and two will be merged to prevent possible errors from arising and to make running the tool easier for users. And, an additional parameter to visualize which genes of interest are highly expressed within a cluster will be made. 
 
-### Pipeline Breakdown
+### High Level Pipeline Breakdown
  
+![COMPgpWorkflow (2)](https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png)
+The original pipeline works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, clusters and quantifies the cells identified. In the end, the program outputs... 
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
@@ -40,7 +42,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 
 ## Proposed Solution 
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
-The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered.
+The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered. (include outputs and what they contain) 
 
 ![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
 The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add a parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs. **(A.)** This is where the proposed merging of the two pipelined will occurr. **(B.)** This is where the optional parameters mentioned in 'Goals and Non-Goals' will be added.  
