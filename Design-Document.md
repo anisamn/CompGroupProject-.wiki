@@ -7,16 +7,18 @@ The project is meant to add and improve the original 'scRNA-Seq Variation in Mou
 The coordinated contraction of a heartbeat is established by the cardiac conduction system. This is an organization of muscle cells in the walls of the heart, essential for its formation and functioning. Disturbances to this system can lead to health defects and even death.
 The cardiac conduction system is made up of sinoatrial node, His bundle, Purkinje fibers, atrioventricular node, and bundle branch. The distinctive components of the cardiac conduction system contain significant intracomponent cell-type heterogeneity, meaning all parts contain unique cardiac cell types, each with their own set of properties.
 An analysis of the individual cells within the CCS can aid researchers in developing a better understanding of heart development and functioning. 
-The complexity of tissue within this system prevents in depth investigation on the cells within. When studying the molecular signatures of cardiac conduction cell types, a number of challenges arise. These include: 
+The complexity of tissue within this system prevents in depth investigation on the cells within. When studying the molecular signatures of cardiac conduction cell types, a number of challenges arise. 
+These include: 
 - Low total number of muscle cells within the heart
 - Understanding the complex organization of the cardiac conduction system  
 - Difficulty isolating the muscle cells from the heart 
 - limited number of molecular markers for the cells within the cardiac conduction system
+
 To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow for global gene expression analysis at a single cell resolution. ScRNA-seq can find expression differences between individual cells in tissues. The goal of the original scRNA-Seq Variation in Mouse Heart Pipeline was to create a software tool that would remap, quantify and cluster developing mouse heart cells from their NCBI GEO Repository (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132658). This tool can be used to find genes within the cardiac conduction system express high variance within clusters. 
 
 ### Pipeline Breakdown
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
-
+The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first retrieves SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. The second obtains related GEO information, and passes the CellRanger and GEO data to Seurat. In a final step, the genomic information is quantified and clustered. 
 
 ## Context 
 As mentioned above, single-cell RNA sequencing is used to allow for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The scRNA-Seq Variation in Mouse Heart Pipeline was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by Cell Ranger. The Cell Ranger output can then be used to make plots and tables of significant clusters and differentially expressed features. 
