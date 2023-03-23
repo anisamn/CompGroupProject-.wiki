@@ -45,6 +45,9 @@ The main goals are to merge the two pipelines as suggested by the original scRNA
 
 
 ## Milestones 
+- Completion of Pipeline merge 
+- Completion of parameter addition 
+- Completion of final presentation 
 
 ### Timeline 
 
