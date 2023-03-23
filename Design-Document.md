@@ -14,6 +14,11 @@ The complexity of tissue within this system prevents in depth investigation on t
 - limited number of molecular markers for the cells within the CCS 
 To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow for global gene expression analysis at a single cell resolution. ScRNA-seq can find expression differences between individual cells in tissues. The goal of the original scRNA-Seq Variation in Mouse Heart Pipeline was to 're-map, cluster, and quantify scRNA-seq data from (GEO paper)'. This will 'identify genes in the CCS with high expression variance within clusters'. 
 
+### Pipeline Breakdown
+
+![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
+
+
 ## Context 
 As mentioned above, single-cell RNA sequencing is used to allow for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The scRNA-Seq Variation in Mouse Heart Pipeline was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by Cell Ranger. The Cell Ranger output can then be used to make plots and tables of significant clusters and differentially expressed features. 
 
@@ -30,12 +35,9 @@ This pipeline will help researchers more easily differentiate cells from the sam
 - Don't worry too much about plots output by pipeline 2
 
 ## Proposed Solution 
+![COMPgpWorkflow (1)](https://user-images.githubusercontent.com/125702969/227280361-35b35634-d0da-4003-8a6d-f23735daa36f.png)
 The main goals are to merge the two pipelines as suggested by the original scRNA-Seq Variation in Mouse Heart Pipeline GitHub and to add parameter to pipeline two that would see if genes of interest are highly expressed from the output CSVs.  
 
-### Pipeline Breakdown
-[mouseheartpipeline.pdf](https://github.com/anisamn/CompGroupProject-/files/11053550/mouseheartpipeline.pdf)
-![pipelineimage](https://github.com/anisamn/CompGroupProject-/files/11053550/mouseheartpipeline.pdf)
-![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227279187-d8e1b7f4-6341-4d7b-9048-9167d068e122.png)
 
 
 ## Milestones 
