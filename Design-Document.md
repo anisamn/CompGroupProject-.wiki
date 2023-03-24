@@ -24,7 +24,6 @@ As mentioned above, single-cell RNA sequencing is used for global gene expressio
 To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter will be made after the clustering stage of pipeline two that will create a list of highly expressed MYBPHL positive cells, identify a list of highly expressed genes from these cells, then re-cluster the list of highly expressed genes. 
 
 ### Pipeline Breakdown
- 
 <img src="https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png" width="500" height="500">
 
 The original tool works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, and clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. The zones in this case represent the three regions of microdissection from which developing mouse heart cells were harvested. Zone I is the sinoatrial node region, Zone II is the atrioventricular node and His region, and Zone III represents the bundle and Purkinje fiber region. An example of these outputs can be seen in the paper linked in the references below. 
@@ -54,7 +53,6 @@ The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227393937-d72af62e-aec8-4467-913a-bcf7bc7c1e8c.png)
 
 The main goal is to apply a new parameter to the pipeline that would highlight the gene of interest, MYBPHL. As seen in yellow and titled 'New parameter following clustering in pipeline 2' from the image above, the steps of implementing the goal would occur in four steps. Following the clustering of genes in pipeline two, the user would then run the new program that would take in the output CSV files in 'seurat_output' and identify cells that are MYBPHL positive. These cells would then be investigated for highly expressed genes. The genes found would be placed in a CSV file, and used for re-clustering. The final output would contain a CSV table for the genes identified in each zone, and images of their mapping in the zones. The importance of tasks for the main goal are listed in order in yellow from the image above. Overall importance of tasks are listed in order in the Goals and Non-Goals section. 
-
 
 ## Milestones 
 - Completion of extraction of MYBPHL positive cells by April 5th 
