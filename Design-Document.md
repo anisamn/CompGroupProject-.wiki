@@ -25,8 +25,8 @@ To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter 
 
 ### Pipeline Breakdown
  
-![COMPgpWorkflow (2)]<img src="https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png" width="100" height="100">
-(https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png =100x100)
+![COMPgpWorkflow (2)]<img src="https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png" width="250" height="250">
+
 # change image size!
 # change flow to include new goal
 The original tool works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, and clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. 
@@ -56,9 +56,9 @@ The main goal is to apply a new parameter to the pipeline that would highlight t
 
 
 ## Milestones 
-- Completion of extraction of MYBPHL positive cells (A) by April 5th 
-- Completion of list of highly expressed genes from positive cells (B) by April 12th 
-- Completion of list re-clustering (C) by April 24th
+- Completion of extraction of MYBPHL positive cells by April 5th 
+- Completion of list of highly expressed genes from positive cells by April 12th 
+- Completion of list re-clustering by April 24th
 
 ### Timeline 
 
