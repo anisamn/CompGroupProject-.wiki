@@ -12,7 +12,7 @@ These include:
 - Low total number of muscle cells within the heart
 - Understanding the complex organization of the cardiac conduction system  
 - Difficulty isolating the muscle cells from the heart 
-- limited number of molecular markers for the cells within the cardiac conduction system
+- Limited number of molecular markers for the cells within the cardiac conduction system
 
 To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow for global gene expression analysis at a single cell resolution. ScRNA-seq can find expression differences between individual cells in tissues. The goal of the original scRNA-Seq Variation in Mouse Heart Pipeline was to create a software tool that would remap, quantify and cluster developing mouse heart cells from their NCBI GEO Repository (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132658). This tool can be used to find genes within the cardiac conduction system that express high variance within clusters. 
 
@@ -20,15 +20,15 @@ To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow f
 Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W., Chirikian, O., Choi, S., Venkatraman, S., Adams, E. L., Tessier-Lavigne, M., Wu, J. C., &amp; Wu, S. M. (2019). Transcriptomic profiling of the developing cardiac conduction system at single-cell resolution. Circulation Research, 125(4), 379–397. https://doi.org/10.1161/circresaha.118.314578 
 
 ## Context 
-As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity of cells within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
-To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter will be added after the clustering stage of pipeline two that will create a list of highly expressed MYBPHL positive cells, identify a list of highly expressed genes from these cells, then re-cluster the list of highly expressed genes. The MYBPHL gene is of interest because... 
+As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
+To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter will be made after the clustering stage of pipeline two that will create a list of highly expressed MYBPHL positive cells, identify a list of highly expressed genes from these cells, then re-cluster the list of highly expressed genes. 
 
 ### Pipeline Breakdown
  
-![COMPgpWorkflow (2)](https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png)
+![COMPgpWorkflow (2)](https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png =100x100)
 # change image size!
 # change flow to include new goal
-The original tool works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. 
+The original tool works in two pipelines. Pipeline one brings in related SRA data from NCBI, converts it to CellRanger useable form, then passes it to the tool CellRanger. Pipeline two brings in related GEO data from NCBI, reformats it to Seurat usable form, then passes it to a final step that runs Seurat, and clusters and quantifies the cells identified. In the end, the program outputs a folder called 'seurat_output' that contains t-SNE plots for the three zones of clustered cells and tables of significant clusters in each zone. 
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
