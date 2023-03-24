@@ -25,7 +25,7 @@ To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter 
 
 ### Pipeline Breakdown
  
-![COMPgpWorkflow (2)]<img src="https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png" width="250" height="250">
+![COMPgpWorkflow (2)]<img src="https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png" width="500" height="500">
 
 # change image size!
 # change flow to include new goal
