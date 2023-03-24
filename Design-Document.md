@@ -32,9 +32,12 @@ The original tool works in two pipelines. Pipeline one brings in related SRA dat
 
 ## Goals and Non-Goals 
 This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
+
 ### Goals 
 - Main goal: Add a parameter that re-clusters highly expressed genes of cells that are MYBPHL positive. 
+
 -- if time -- 
+
 - With clusters, sort and identify new clusters from hallmark gene list 
 - Find and list highly differently expressed genes 
 ### Non-Goals 
@@ -44,7 +47,7 @@ This pipeline will help researchers more easily differentiate cells from the sam
 
 ## Proposed Solution 
 ![COMPgpWorkflow (3)](https://user-images.githubusercontent.com/125702969/227310721-23fb91d4-4b5f-41c7-8a1e-86d1c8c3948e.png)
-The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first is made of of four steps wherein the program creates two folders that will be filled with genomic data and FastQ files. It then retrieves heart cell SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. Outputs from CellRanger will fill the 'cellranger_output' file. The second pipeline works in two steps before passing its outputs to a final program. It first obtains related GEO information, and passes the CellRanger and GEO data to 'Clustering.R'. In a final step, the genomic information is quantified and clustered. Once 'Clustering.R' has finished, the program creates a file containing six outputs. Three are images of the gene clusters from each zone, and three are tables containing gene information of the contents of each zone.   
+The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines. The first contains four steps wherein the program creates two folders that will be filled with genomic data and FastQ files. It then retrieves heart cell SRA data from NCBI, converts it to a CellRanger readable form, then passes it to the tool CellRanger. Outputs from CellRanger will fill the 'cellranger_output' file. The second pipeline works in two steps before passing its outputs to a final program. It first obtains related GEO information, and passes the CellRanger and GEO data to 'Clustering.R'. This is where Seurat reorganizes the input data, and in a final step, the genomic information is quantified and clustered. Once 'Clustering.R' has finished, the program creates a file containing six outputs. Three are images of the gene clusters from each zone, and three are tables containing gene information of the contents of each zone.   
 
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227393937-d72af62e-aec8-4467-913a-bcf7bc7c1e8c.png)
 
