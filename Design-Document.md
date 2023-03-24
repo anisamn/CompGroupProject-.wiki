@@ -1,7 +1,7 @@
 # Welcome to the scRNA-Seq Variation in Heart Cells Design Document! 
 
 This project was completed by Anisa Nasse, Sid Mehrotra, Saavan Patel and Samantha Rutherford for Dr. Wheeler's COMP 383/483 Computational Biology course. 
-The project is meant to add and improve the original 'scRNA-Seq Variation in Mouse Heart Pipeline' created by the Barefield Lab.  
+The project is meant to add new parameters to the original 'scRNA-Seq Variation in Mouse Heart Pipeline' created by the Barefield Lab.  
 
 ## Overview 
 The coordinated contraction of a heartbeat is established by the cardiac conduction system. This is an organization of muscle cells in the walls of the heart, essential for its formation and functioning. Disturbances to this system can lead to health defects and even death.
