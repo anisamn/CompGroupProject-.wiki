@@ -63,15 +63,17 @@ The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines
 
 ### Solution
 
-## Pipeline 3 Overview 
+** Pipeline 3 Overview 
 ![COMPgpWorkflow](https://user-images.githubusercontent.com/125702969/227393937-d72af62e-aec8-4467-913a-bcf7bc7c1e8c.png)
 
 The main goal is to apply a new parameter to the pipeline that would highlight the gene of interest, MYBPHL. As seen in yellow and titled 'New parameter following clustering in pipeline 2' from the image above, the steps of implementing the goal would occur in four steps. Following the clustering of genes in pipeline two, the user would then run the new program that would take in the output CSV files in 'seurat_output' and identify cells that are MYBPHL positive. These cells would then be investigated for highly expressed genes. The genes found would be placed in a CSV file, and used for re-clustering. The final output would contain a CSV table for the genes identified in each zone, and images of their mapping in the zones. The importance of tasks for the main goal are listed in order in yellow from the image above. Overall importance of tasks are listed in order in the Goals and Non-Goals section. 
 
-## Pipeline 3 Closer Look 
+** Pipeline 3 Closer Look 
 
 ![FinalFlow png-1](https://user-images.githubusercontent.com/125702969/235314213-46f5091d-7cea-4565-ae82-29cc9df8db7b.png)
 
+Pipeline three can be separated into two general steps. The first is the pulling of associated cells. Once pipeline three is started, the user will be prompted to input a gene of interest. This string is then passed through cellPull.py, which calls the R script pullCellsAny. This program uses a combination of outputs from pipeline two and Seurat commands to create .path folders and CSV files containing RNA reads for the genes identified in the cells for each of the four heart regions. 
+Following the completion of cell pulling, the second half of pipeline three is started, this involves the re-clustering of the cells associated with the gene of interest. This section of pipeline three begins in the cluteringAnalysis_GOI.py script where an output file called seurat_output_GOI is created and the R script Clustering_MYBPHL is called. This program then utilizes Seurat and the cell pull outputs to create two t-SNE plots of the re-clustered cells. 
 
 
 ## Milestones 
