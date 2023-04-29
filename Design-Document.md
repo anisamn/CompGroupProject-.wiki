@@ -20,8 +20,8 @@ To avoid these issues, single-cell RNA sequencing (scRNA-seq) is used to allow f
 Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W., Chirikian, O., Choi, S., Venkatraman, S., Adams, E. L., Tessier-Lavigne, M., Wu, J. C., &amp; Wu, S. M. (2019). Transcriptomic profiling of the developing cardiac conduction system at single-cell resolution. Circulation Research, 125(4), 379–397. https://doi.org/10.1161/circresaha.118.314578 
 
 ## Context 
-As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
-To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter will be made after the clustering stage of pipeline two that will create a list of highly expressed MYBPHL positive cells, identify a list of highly expressed genes from these cells, then re-cluster the list of highly expressed genes. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;As mentioned above, single-cell RNA sequencing is used for global gene expression analysis at a single cell resolution and to improve research on cell-type heterogeneity within the same tissue type. An understanding of cell heterogeneity is significant for developing targeted drugs and for the creation of new therapeutic approaches. It can also allow for a deeper understanding of the tissues and systems that use these cells. To identify the cells present, and map them to clusters, the pipeline scRNA-Seq Variation in Mouse Heart was created. The tool was created to retrieve fastq files from NCBI and map the reads pulled to a heart model created by CellRanger. The CellRanger output, combined with analysis by Seurat, can then be used to make plots and tables of significant clusters and differentially expressed features.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;To add to the original scRNA-Seq Variation in Mouse Heart tool, a new parameter will be made after the clustering stage of pipeline two that will create a list of highly expressed MYBPHL positive cells, identify a list of highly expressed genes from these cells, then re-cluster the list of highly expressed genes. 
 
 ### Pipeline Breakdown
 <img src="https://user-images.githubusercontent.com/125702969/227303265-af49239c-505d-47e4-9476-5bd7e17c3b5d.png" width="500" height="500">
@@ -32,7 +32,7 @@ The original tool works in two pipelines. Pipeline one brings in related SRA dat
 Goodyer, W. R., Beyersdorf, B. M., Paik, D. T., Tian, L., Li, G., Buikema, J. W., Chirikian, O., Choi, S., Venkatraman, S., Adams, E. L., Tessier-Lavigne, M., Wu, J. C., &amp; Wu, S. M. (2019). Transcriptomic profiling of the developing cardiac conduction system at single-cell resolution. Circulation Research, 125(4), 379–397. https://doi.org/10.1161/circresaha.118.314578 
 
 ## Goals and Non-Goals 
-This pipeline will help researchers more easily differentiate cells from the same tissue samples. 
+This pipeline will help to better understand the roles of key genes within the cardiac conduction system.  
 
 ### Goals 
 - Main goal: Add a parameter that re-clusters highly expressed genes of cells that are MYBPHL positive. 
@@ -72,8 +72,8 @@ The main goal is to apply a new parameter to the pipeline that would highlight t
 
 ![FinalFlow png-1](https://user-images.githubusercontent.com/125702969/235314213-46f5091d-7cea-4565-ae82-29cc9df8db7b.png)
 
-Pipeline three can be separated into two general steps. The first is the pulling of associated cells. Once pipeline three is started, the user will be prompted to input a gene of interest. This string is then passed through cellPull.py, which calls the R script pullCellsAny. This program uses a combination of outputs from pipeline two and Seurat commands to create .path folders and CSV files containing RNA reads for the genes identified in the cells for each of the four heart regions. 
-Following the completion of cell pulling, the second half of pipeline three is started, this involves the re-clustering of the cells associated with the gene of interest. This section of pipeline three begins in the cluteringAnalysis_GOI.py script where an output file called seurat_output_GOI is created and the R script Clustering_MYBPHL is called. This program then utilizes Seurat and the cell pull outputs to create two t-SNE plots of the re-clustered cells. 
+Pipeline three can be separated into two general steps. The first is the pulling of associated cells, and the second involves re-clustering. Once pipeline three is started, the user will be prompted to input a gene of interest. This string is then passed through cellPull.py, which calls the R script pullCellsAny. This program uses a combination of outputs from pipeline two and Seurat commands to create .path folders, and CSV files containing RNA read counts for the genes identified in each cell the four heart regions. 
+Following the completion of cell pulling, the second half of pipeline three is started. This involves the re-clustering of the cells associated with the gene of interest. This section of pipeline three begins in the cluteringAnalysis_GOI.py script where an output file called seurat_output_GOI is created and the R script Clustering_MYBPHL is called. This program then utilizes Seurat and the cell pull outputs to create two t-SNE plots of the re-clustered cells. 
 
 
 ## Milestones 
