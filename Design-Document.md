@@ -69,7 +69,8 @@ The original scRNA-Seq Variation in Mouse Heart tool is made up of two pipelines
 The main goal is to apply a new parameter to the pipeline that would highlight the gene of interest, MYBPHL. As seen in yellow and titled 'New parameter following clustering in pipeline 2' from the image above, the steps of implementing the goal would occur in four steps. Following the clustering of genes in pipeline two, the user would then run the new program that would take in the output CSV files in 'seurat_output' and identify cells that are MYBPHL positive. These cells would then be investigated for highly expressed genes. The genes found would be placed in a CSV file, and used for re-clustering. The final output would contain a CSV table for the genes identified in each zone, and images of their mapping in the zones. The importance of tasks for the main goal are listed in order in yellow from the image above. Overall importance of tasks are listed in order in the Goals and Non-Goals section. 
 
 ## Pipeline 3 Closer Look 
-[FinalFlow.pdf](https://github.com/anisamn/CompGroupProject-/files/11359656/FinalFlow.pdf)
+[FinalFlow.png.pdf](https://github.com/anisamn/CompGroupProject-/files/11359659/FinalFlow.png.pdf)
+
 
 
 ## Milestones 
